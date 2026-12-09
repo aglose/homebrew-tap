@@ -9,9 +9,9 @@
 cask "dittomark" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.2"
-  sha256 arm:   "29cd9f243727d4182822da06dfd65084ce4e92ef8e7987132f0abb6efc8c29a0",
-         intel: "a031210fe526f9fb4830c4a1f9fab4b36dcdfab1ac4f22e7942a888052568a25"
+  version "0.1.3"
+  sha256 arm:   "c0a2bfbe6ed8d402e7c99093be8dda90f6bb5759370e9285309a4549db45a89b",
+         intel: "5cee87f6671b9d8d138dc635d6c266d84a6ffc2dc78b4742024bc57edef048c2"
 
   url "https://github.com/aglose/dittomark/releases/download/v#{version}/dittomark-#{arch}-apple-darwin.tar.gz"
   name "dittomark"
