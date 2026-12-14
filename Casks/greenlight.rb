@@ -9,9 +9,9 @@
 cask "greenlight" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "a9113fe7f31b2724497dbb908ebc56031f68f73c8825914ff23bed18028318e7",
-         intel: "fec7b80e2bb6e6fdf1f7c28bc962e4013ae1c148c437e5b75599707e01da4649"
+  version "0.5.1"
+  sha256 arm:   "171cb3ab7ca5467b1c8e077151f01abeac210a684ed20f7610eff4e1007aafa6",
+         intel: "ecf1f9c46875122ed7153aa3d225a82a429ce9b2079790b6be8ac69d9af6ca67"
 
   url "https://github.com/aglose/greenlight/releases/download/v#{version}/greenlight-#{arch}-apple-darwin.tar.gz"
   name "greenlight"
